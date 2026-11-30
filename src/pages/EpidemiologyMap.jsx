@@ -2208,7 +2208,7 @@ function EpidemiologicMap({ isPrivateView = false }) {
   }, [endemiaAtual, todosPacientes, activeStyle]);
 
   return (
-    <div className="flex h-screen w-full overflow-hidden bg-linear-to-r from-[#b8bdc3] via-[#c9dbe9] to-[#bfdcee]">
+    <div className="flex h-screen w-full overflow-hidden bg-linear-to-r from-[#ffffff] via-[#d8e4ed] to-[#c8dbe8]">
       <Helmet>
         <title>Mapa Epidemiológico - Extensão Territórial</title>
       </Helmet>

@@ -57,7 +57,8 @@ export default function NotFound() {
 
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-500 sm:text-base">
             A rota que você tentou acessar não existe, foi movida ou você não
-            tem permissão para visualizá-la.
+            tem permissão para visualizá-la. Volte para a Página anterior ou
+            inicial e tente novamente.
           </p>
 
           {/* Botões de ação */}
