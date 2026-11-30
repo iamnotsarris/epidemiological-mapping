@@ -62,7 +62,6 @@
         vlibrasScript.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
         vlibrasScript.async = true;
         vlibrasScript.onload = () => {
-          // Fica observando quando o VLibras for injetado no DOM
           const observer = new MutationObserver(() => {
             const wrapper = document.getElementById("vlibras-access-wrapper");
             const anchor = document.getElementById("vlibras-anchor");
