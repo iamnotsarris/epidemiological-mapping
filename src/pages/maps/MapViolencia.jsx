@@ -2280,7 +2280,7 @@ export default function MapViolencia({ isPrivateView = true }) {
   }, [todosPacientes, activeStyle, filtroPeriodo, dataInicio, dataFim]);
 
   return (
-    <div className="flex h-screen w-full bg-slate-50 overflow-hidden">
+    <div className="flex h-screen w-full bg-slate-50 overflow-hidden bg-linear-to-r from-[#b8bdc3] via-[#c9dbe9] to-[#bfdcee]">
       <Helmet>
         <title>Mapa Epidemiológico - Violência Doméstica</title>
       </Helmet>
